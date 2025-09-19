@@ -1,0 +1,31 @@
+p{
+  list-style-position: disinside;
+  text-align: justify;
+  text-justify: inter-word;
+  margin-right: 100px; /* linkleri birbirinden ayırır */
+  text-decoration: none;
+  text-align: left;
+}
+body{
+  background-color: rgb(161, 162, 136);
+  font-size: large;}
+h4{
+  color: rgb(2, 2, 85);} 
+
+ a {
+  display: inline-block; 
+  color: rgb(32, 53, 7);
+  
+  margin-right: 100px; /* linkleri birbirinden ayırır */
+  text-decoration: dashed;
+}
+h1 { text-align: left;
+  color: rgb(2, 2, 85);} 
+  image{
+    display: flex;
+    justify-content: right; /* yatayda ortalar */
+    flex-direction: center; /* dikeyde ortalar */
+    /* align-items: center; üstten hizalamak için flex-start */
+    align-items: safe; /* üstten hizalamak için flex-start */
+    
+  }
